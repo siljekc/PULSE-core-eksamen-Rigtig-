@@ -91,6 +91,14 @@ body {
     top: 25px;
 }
 
+/* hover-effekt på logo så det skifter når man har mus over*/
+.logo img:hover{
+    content: url(../images/grålogo.png);
+    width: 90px;
+    height:auto;
+     transform: translate(15px, 15px);
+}
+
 
 /* HERO SEKTION */
 .hero {

@@ -51,3 +51,5 @@ function opdaterPrikker() {
         prikker[2].classList.add("aktiv");
     }
 }
+
+//laver hover på logo så det skifter når man har musen over//
