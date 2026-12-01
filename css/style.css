@@ -568,3 +568,30 @@ footer{
     font-family: "Sulphur Point";
     font-size: 10px;
 }
+
+/*anchor point som fører tilbage til toppen*/
+.top-knap {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 40px;
+    height: 40px;
+    border-radius: 40%;
+    background: linear-gradient(120deg, #dce5f2, #d9d7e9, #c9cbd5);
+    color: #0d0d0d;
+    font-size: 28px;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    transition: 0.3s ease;
+}
+
+.top-knap:hover {
+    background: #8fa5c4;
+    transform: translateY(-5px);
+}
+html {
+    scroll-behavior: smooth;
+}
