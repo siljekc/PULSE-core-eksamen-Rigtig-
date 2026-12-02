@@ -148,14 +148,9 @@ border-bottom: 0.5px solid #d9d9d9;
     padding: 12px 45px;
     border: none;
     border-radius: 50px;
-    background: linear-gradient(
-    120deg,
-    #dce5f2,
-    #d9d7e9,
-    #c9cbd5
-    );
+    background:rgba(55,85,145,1);
 
-    color: black;
+    color: rgb(0, 0, 0);
     font-family: "Sulphur Point", sans-serif;
     font-size: 24px;
     font-weight: 700;
@@ -166,8 +161,13 @@ border-bottom: 0.5px solid #d9d9d9;
 }
 
 .shop-knap:hover {
-    background:rgba(55,85,145,1);
-    color: #ffff;
+     background: linear-gradient(
+    120deg,
+    #dce5f2,
+    #d9d7e9,
+    #c9cbd5
+    );
+    color: #000000;
     transform: translateY(5px);
 }
 
