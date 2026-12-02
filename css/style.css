@@ -74,7 +74,7 @@ body {
 /* HOVER-EFFEKT */
 
 .navigation a:hover {
-        background-color:rgba(55,85,145,0.55);
+    background-color:rgba(55,85,145,1);
         color: white;
 
     transform: translateY(5px);
