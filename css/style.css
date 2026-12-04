@@ -206,7 +206,7 @@ border-bottom: 0.5px solid #d9d9d9;
 .pil{
     position: absolute;
     top: 50%;
-    transform: translateY(-50);
+    transform: translateY(-50%);
     z-index: 10;
     background-color: rgba(0, 0, 0, 0.305);
     color: white;
@@ -337,7 +337,7 @@ border-bottom: 0.5px solid #d9d9d9;
 
 .features-boks p{
     font-family: "Lexend tera";
-    font-weight: 300px;
+    font-weight: 300;
     font-size: 13px;
     text-align: left;
     color:#0d0d0d;
