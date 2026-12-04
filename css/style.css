@@ -379,8 +379,8 @@ border-bottom: 0.5px solid #d9d9d9;
     text-decoration: none;
     transition: all 0.3s ease;
 
-    bottom: 20%;
-    Left: 65%;
+    bottom: 15%;
+    Left: 70%;
 }
 
 .app-knap:hover {
@@ -597,4 +597,220 @@ footer{
 }
 html {
     scroll-behavior: smooth;
+}
+
+/* RESPONSIVT DESIGN - så skærmen tilpasses til mobil */
+
+@media (max-width: 768px) {
+
+    body {
+        overflow-wrap: break-word;
+    }
+
+    /* HEADER OG NAVIGATION */
+
+    .header {
+        height: auto;
+        padding: 20px;
+        justify-content: center;
+    }
+
+    .logo {
+        position: static;
+    }
+
+    .logo img {
+        width: 80px;
+    }
+
+    .logo img:hover {
+        width: 80px;
+        transform: none;
+    }
+
+    .navigation {
+        width: auto;
+        margin: 15px 10px 30px;
+        padding: 10px;
+        gap: 5px;
+        flex-wrap: wrap;
+    }
+
+    .navigation a {
+        font-size: 12px;
+        letter-spacing: 1px;
+        padding: 8px;
+    }
+
+    /* HERO SEKTION */
+
+    .hero {
+        flex-direction: column;
+        min-height: auto;
+        padding: 30px 20px;
+        gap: 30px;
+    }
+
+    .hero-tekst {
+        position: static;
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-tekst h1 {
+        font-size: 24px;
+    }
+
+    .hero-tekst p {
+        font-size: 14px;
+    }
+
+    .hero-tekst br {
+        display: none;
+    }
+
+    .shop-knap {
+        margin: 20px auto;
+        font-size: 18px;
+        padding: 12px 25px;
+    }
+
+    .hero-billeder {
+        position: static;
+        width: 100%;
+        height: auto;
+    }
+
+    .ur-galleri {
+        width: 100%;
+        height: 300px;
+        border-radius: 25px;
+    }
+
+    .prik-indikator {
+        width: 100%;
+    }
+
+    /* FEATURES SEKTION */
+
+    .features-overskrift {
+        font-size: 22px;
+    }
+
+    .features-container {
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .features-boks {
+        width: 85%;
+        height: auto;
+        padding: 20px;
+        box-sizing: border-box;
+        flex-direction: column;
+        border-radius: 25px;
+    }
+
+    .features-boks img {
+        width: 150px;
+        height: 150px;
+        max-width: 100%;
+    }
+
+    .features-boks h3,
+    .features-boks p {
+        text-align: center;
+    }
+
+    /* APP SEKTION */
+
+    .app-baggrund {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 30px 20px;
+        gap: 25px;
+    }
+
+    .app-grid {
+        display: none;
+    }
+
+    .app-overskrift {
+        position: static;
+        transform: none;
+        font-size: 20px;
+        order: -2;
+    }
+
+    .app-telefon {
+        order: -1;
+        text-align: center;
+    }
+
+    .app-telefon img {
+        position: static;
+        transform: none;
+        width: 180px;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .app-tekst {
+        position: static;
+        transform: none;
+        font-size: 14px;
+    }
+
+    .app-linje {
+        display: none;
+    }
+
+    .app-knap {
+        position: static;
+        font-size: 18px;
+        padding: 12px 25px;
+        order: 1;
+    }
+
+    /* FOOTER */
+
+    footer {
+        padding: 30px 20px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .footer-brand {
+        flex-direction: column;
+    }
+
+    .footer-navn {
+        font-size: 22px;
+    }
+
+    .footer-contact {
+        align-items: center;
+        max-width: 100%;
+    }
+
+    .footer-contact a {
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .top-knap {
+        bottom: 15px;
+        right: 15px;
+    }
 }
