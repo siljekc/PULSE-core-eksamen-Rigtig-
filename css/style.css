@@ -13,7 +13,6 @@ body {
 
 
 /* HEADER / NAVIGATION */
-
 .header {
     display: flex;
     height: 190px;
@@ -50,10 +49,7 @@ body {
     );
 }
 
-
-
 /* NAVIGATIONSKNAPPER */
-
 .navigation a{
     display: inline-block;
 
@@ -71,8 +67,7 @@ body {
     transition: all 0.3s ease;
 }
 
-/* HOVER-EFFEKT */
-
+/* HOVER-EFFEKT på knapper i nav-bar */
 .navigation a:hover {
     background-color:rgba(55,85,145,1);
         color: white;
@@ -91,7 +86,8 @@ body {
     top: 25px;
 }
 
-/* hover-effekt på logo så det skifter når man har mus over*/
+/* hover-effekt på logo så det skifter når man har mus over. 
+Dette indikerer at den kan trykkes på for at komme tilbage til startsiden*/
 .logo img:hover{
     content: url(../images/grålogo.png);
     width: 90px;
@@ -141,6 +137,7 @@ border-bottom: 0.5px solid #d9d9d9;
     margin-bottom: 35px;
 }
 
+/*Styler CTA knap her. Fokus på at den skiller sig ud fra knapper i nav-bar*/
 .shop-knap{
     display: block;
     width: fit-content;
@@ -171,7 +168,7 @@ border-bottom: 0.5px solid #d9d9d9;
     transform: translateY(5px);
 }
 
-/* HERO BILLEDER AF UR*/
+/* BILLEDE-GALLERI AF UR*/
 .hero-billeder{
     position: absolute;
     right: 130px;
@@ -240,6 +237,7 @@ border-bottom: 0.5px solid #d9d9d9;
     right: 15px;
 }
 
+/*pil tasterne inde i pil-knapperne*/
 .venstre-pil::before {
     content: "‹";
     font-size: 13px;
@@ -256,7 +254,7 @@ border-bottom: 0.5px solid #d9d9d9;
     background-color: rgba(255,255,255,0.5);
 }
 
-/*prik indikatorer til billeder*/
+/*prik indikatorer til billeder, som skifter*/
 .prik{
     width: 8px;
     height: 8px;
@@ -275,13 +273,14 @@ border-bottom: 0.5px solid #d9d9d9;
     margin-left: auto;
 }
 
+/*Aktiv=den prik, som indikerer hvilket billede, der bliver vist*/
 .aktiv{
     width: 10px;
     height: 10px;
     background-color: #fcfcfc;
 }
 
-
+/*LAVER FEATURES-SEKTION*/
 .features-overskrift{
     font-family: "Lexend Tera", sans-serif;
     font-weight: 700;
@@ -344,6 +343,9 @@ border-bottom: 0.5px solid #d9d9d9;
     color:#0d0d0d;
 }
 
+
+/*LAVER APP-SEKTION*/
+
 .app-baggrund{
     position: relative
 }
@@ -354,7 +356,6 @@ border-bottom: 0.5px solid #d9d9d9;
     display: block;
     margin: auto;
 }
-
 
 .app-knap{
     display: block;
@@ -423,6 +424,8 @@ border-bottom: 0.5px solid #d9d9d9;
     margin: 0;
 }
 
+/* positionerer tekst-stykker til app-sektionen. 
+De skal stå bestemt ud fra telefonen, og derefter have stiblede linjer*/
 .aktivitet {
     top: 48%;
     left: 18%;
@@ -480,7 +483,7 @@ border-bottom: 0.5px solid #d9d9d9;
     transform: rotate(90deg);
 }
 
-/*STYLER FOOTER*/
+/*STYLER FOOTER-SEKTION*/
 footer{
     background-color:#0d0d0d;
     color: white;
@@ -569,7 +572,7 @@ footer{
     font-size: 10px;
 }
 
-/*anchor point som fører tilbage til toppen*/
+/*top-knap=anchor point som fører tilbage til toppen*/
 .top-knap {
     position: fixed;
     bottom: 30px;

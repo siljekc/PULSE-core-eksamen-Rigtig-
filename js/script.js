@@ -14,7 +14,7 @@ function skiftUr() {
     opdaterPrikker();
 }
 
-// gør så der skiftes til næste ur i rækken når der klikkes//
+// gør så der skiftes til næste ur i rækken når der klikkes på højre//
 hoejrePil.addEventListener("click", function() {
     nuvaerendeUr++;
 
@@ -25,7 +25,7 @@ hoejrePil.addEventListener("click", function() {
     skiftUr();
 });
 
-// Forrige ur//
+// Gør så der skiftes til forrige ur når man klikker på venstre//
 venstrePil.addEventListener("click", function() {
     nuvaerendeUr--;
 
@@ -36,7 +36,7 @@ venstrePil.addEventListener("click", function() {
     skiftUr();
 });
 
-//prikker under billeder, som skifter ved billede-skift//
+//prikker under billede-galleri, som skifter ved billede-skift//
 const prikker = document.querySelectorAll(".prik");
 function opdaterPrikker() {
     prikker[0].classList.remove("aktiv");
@@ -51,5 +51,4 @@ function opdaterPrikker() {
         prikker[2].classList.add("aktiv");
     }
 }
-
-//laver hover på logo så det skifter når man har musen over//
+//aktiv= den prik som vises størst og indikerer, at det er det billede i rækken, som vises//
