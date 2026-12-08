@@ -68,12 +68,15 @@ body {
 }
 
 /* HOVER-EFFEKT på knapper i nav-bar */
+/* Når man har mus over knapperne, skifter baggrundsfarven til blå og teksten bliver hvid.
+Derudover flytter knappen sig 5px nedad, hvilket giver en effekt af at knappen bliver trykket ned, når man har mus over. */
 .navigation a:hover {
     background-color:rgba(55,85,145,1);
         color: white;
 
     transform: translateY(5px);
 }
+
 
 .logo img {
     width: 120px;
@@ -157,6 +160,8 @@ border-bottom: 0.5px solid #d9d9d9;
     transition: all 0.3s ease;
 }
 
+/* hover-effekt på CTA knap i hero-sektion. Når man har mus over knappen, 
+skifter baggrundsfarven og knapperne rykker sig 5px nedad*/
 .shop-knap:hover {
      background: linear-gradient(
     120deg,
@@ -317,6 +322,8 @@ border-bottom: 0.5px solid #d9d9d9;
 
 }
 
+/* hover-effekt på features-boksene. Når man har mus over boksen, 
+skifter baggrundsfarven til en lysere grå farve*/
 .features-boks:hover{
     background-color:#d9d9d9;
 }
@@ -382,12 +389,15 @@ border-bottom: 0.5px solid #d9d9d9;
     bottom: 15%;
     Left: 70%;
 }
+/*transistion: all 0.3s ease; bruges til at gøre hover-effekten glidende, så knappen ikke skifter farve og flytter sig brat, 
+men derimod glider over 0.3 sekunder*/
 
 .app-knap:hover {
     background:rgba(55,85,145,1);
     color: #ffff;
     transform: translateY(5px);
 }  
+
 
 .app-overskrift{
     font-family: "Lexend Tera", sans-serif;
@@ -572,7 +582,8 @@ footer{
     font-size: 10px;
 }
 
-/*top-knap=anchor point som fører tilbage til toppen*/
+/*top-knap=anchor link som fører tilbage til toppen*/
+/* position fixed gør så knappen altid er synlig, uanset hvor man scroller på siden*/
 .top-knap {
     position: fixed;
     bottom: 30px;
@@ -595,6 +606,8 @@ footer{
     background: #8fa5c4;
     transform: translateY(-5px);
 }
+/* translateY bruges til at flytte knappen i y-aksen for hovereffekt, 
+så den bevæger sig opad når man har mus over*/
 html {
     scroll-behavior: smooth;
 }

@@ -5,14 +5,16 @@ const urBilleder = document.querySelector(".ur-billeder");
 const venstrePil = document.querySelector(".venstre-pil")
 const hoejrePil = document.querySelector(".hoejre-pil")
 
-// Holder styr på hvilket billede der vises//
+// NuvaerendeUr holder styr på hvilket billede der vises//
 let nuvaerendeUr = 0;
+// 0 = første billede, 1 = andet billede, 2 = tredje billede//
 
 // Funktion til at skifte billede//
 function skiftUr() {
     urBilleder.style.transform = `translateX(-${nuvaerendeUr * 100}%)`;
     opdaterPrikker();
 }
+//translateX bruges til at flytte billedet i x-aksen, så det næste billede vises//
 
 // gør så der skiftes til næste ur i rækken når der klikkes på højre//
 hoejrePil.addEventListener("click", function() {
